@@ -1,0 +1,135 @@
+% Fancy Calculus I Problem Set Template for KNTU (Persian Version with XePersian)
+% Author: TA
+
+\documentclass[12pt]{article}
+
+% Packages
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{lipsum}
+\usepackage{fontspec}
+\usepackage{xepersian}
+\settextfont{XB Niloofar}
+
+% Colors
+\definecolor{kntuBlue}{HTML}{004B8D}
+\definecolor{kntuGold}{HTML}{C5A900}
+\definecolor{lightgray}{gray}{0.9}
+
+% Header & Footer
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textbf{تمرین ریاضی عمومی ۱}}
+\chead{\textbf{نمونه سوالات ۱}}
+\rhead{\textbf{\thepage}}
+
+% Section formatting
+\titleformat{\section}{\Large\bfseries\color{kntuBlue}}{}{0em}{}
+\titleformat{\subsection}{\large\bfseries\color{kntuGold}}{}{0em}{}
+
+% Fancy title box
+\newtcolorbox{fancytitlebox}{
+  colback=kntuBlue!5!white,
+  colframe=kntuBlue,
+  coltitle=kntuBlue,
+  fonttitle=\bfseries\Large,
+  arc=4mm,
+  outer arc=4mm,
+  enhanced,
+  boxrule=0.8pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+% Problem environment
+\newtcolorbox{problem}{
+  colback=white,
+  colframe=kntuBlue,
+  arc=2mm,
+  outer arc=2mm,
+  boxed title style={colback=kntuBlue,colframe=kntuBlue},
+  title={\textbf{مسئله}},
+  fonttitle=\bfseries,
+  breakable
+}
+
+% Solution environment
+\newenvironment{solution}{
+  \begin{tcolorbox}[colback=lightgray, colframe=gray, title=راه‌حل, breakable]
+}{
+  \end{tcolorbox}
+}
+
+\begin{document}
+
+% Title Box
+\begin{fancytitlebox}
+  \begin{center}
+    {\Huge\bfseries ریاضی عمومی ۱ - تمرین خارج از کلاس}\\[6pt]
+    {\large دانشگاه خواجه نصیرالدین طوسی}\\[4pt]
+    {\large گروه ریاضی}\\[6pt]
+    \textbf{تاریخ:} \underline{\hspace{3cm}} \quad
+    \textbf{دستیاران آموزشی:} سید‌امیر حسینی، مسلم جمال‌پور
+  \end{center}
+\end{fancytitlebox}
+
+\vspace{1cm}
+
+% Instructions Box
+\begin{tcolorbox}[colback=kntuGold!10!white,colframe=kntuGold,title=دستورالعمل‌ها]
+\begin{itemize}[leftmargin=1.2cm]
+  \item نام و شماره دانشجویی خود را در صفحه اول بنویسید.
+  \item استفاده از ماشین حساب و هر‌گونه ابزار خارجی از جمله هوش مصنوعی مجاز نیست مگر اینکه ذکر شده باشد.
+  \item پاسخ‌ها را تا تاریخ اعلام شده تحویل دهید.
+\end{itemize}
+\end{tcolorbox}
+
+\section*{مسائل}
+
+\begin{problem}
+حد زیر را محاسبه کنید:
+\[
+\lim_{x \to 0} \frac{\sin(3x)}{x}.
+\]
+\end{problem}
+
+\begin{problem}
+مشتق تابع زیر را بیابید:
+\[
+f(x) = x^2 e^{3x}.
+\]
+\end{problem}
+
+\begin{problem}
+انتگرال معین زیر را محاسبه کنید:
+\[
+\int_0^1 (3x^2 - 2x + 1) \, dx.
+\]
+\end{problem}
+
+% Uncomment solutions if needed
+%
+%\section*{راه‌حل‌ها}
+%
+%\begin{solution}
+%راه‌حل مسئله ۱...
+%\end{solution}
+%
+%\begin{solution}
+%راه‌حل مسئله ۲...
+%\end{solution}
+%
+%\begin{solution}
+%راه‌حل مسئله ۳...
+%\end{solution}
+
+\end{document}

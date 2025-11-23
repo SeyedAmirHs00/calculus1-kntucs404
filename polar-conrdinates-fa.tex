@@ -1,0 +1,155 @@
+% --- نسخهٔ فارسی قالب تکلیف حساب دیفرانسیل 1 KNTU ---
+% Author: TA
+
+\documentclass[12pt]{article}
+
+% -----------------------
+% بسته‌ها
+% -----------------------
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{datetime2}
+
+% بسته‌های فارسی
+\usepackage{xepersian}
+\settextfont{XB Niloofar}
+\setlatintextfont{Times New Roman}
+
+% -----------------------
+% رنگ‌ها
+% -----------------------
+\definecolor{kntuBlue}{HTML}{004B8D}
+\definecolor{kntuGold}{HTML}{C5A900}
+\definecolor{lightgray}{gray}{0.9}
+
+% -----------------------
+% سرصفحه و پاصفحه
+% -----------------------
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textbf{تمرین حساب دیفرانسیل ۱}}
+\chead{\textbf{مجموعه تمرین ۱}}
+\rhead{\textbf{\thepage}}
+
+% -----------------------
+% قالب‌بندی عنوان‌ها
+% -----------------------
+\titleformat{\section}{\Large\bfseries\color{kntuBlue}}{}{0em}{}
+\titleformat{\subsection}{\large\bfseries\color{kntuGold}}{}{0em}{}
+
+% -----------------------
+% جعبه عنوان زیبا
+% -----------------------
+\newtcolorbox{fancytitlebox}{
+  colback=kntuBlue!5!white,
+  colframe=kntuBlue,
+  coltitle=kntuBlue,
+  fonttitle=\bfseries\Large,
+  arc=4mm,
+  outer arc=4mm,
+  enhanced,
+  boxrule=0.8pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+% -----------------------
+% محیط مسئله
+% -----------------------
+\newtcolorbox{problem}{
+  colback=white,
+  colframe=kntuBlue,
+  arc=2mm,
+  outer arc=2mm,
+  boxed title style={colback=kntuBlue,colframe=kntuBlue},
+  title={\textbf{مسئله}},
+  fonttitle=\bfseries,
+  breakable
+}
+
+% -----------------------
+% محیط حل
+% -----------------------
+\newenvironment{solution}{
+  \begin{tcolorbox}[colback=lightgray, colframe=gray, title=حل, breakable]
+}{
+  \end{tcolorbox}
+}
+
+\begin{document}
+
+% -----------------------
+% جعبه عنوان
+% -----------------------
+\begin{fancytitlebox}
+  \begin{center}
+    {\Huge\bfseries حساب دیفرانسیل ۱ - مجموعه تمرین ۱: مختصات قطبی}\\[6pt]
+    {\large دانشگاه صنعتی خواجه‌نصیرالدین طوسی}\\[4pt]
+    {\large دانشکده ریاضی}\\[6pt]
+    {\textbf{دستیاران آموزشی:} سید امیر حسینی، مسلم جمال‌پور}\\[4pt]
+    {\textbf{تاریخ:} ۱۴۰۴/۰۹/۰۳}
+  \end{center}
+\end{fancytitlebox}
+
+\vspace{1cm}
+
+% -----------------------
+% جعبه دستورالعمل‌ها
+% -----------------------
+\begin{tcolorbox}[colback=kntuGold!10!white,colframe=kntuGold,title=دستورالعمل‌ها]
+\begin{itemize}[rightmargin=1.2cm]
+  \item نام و شماره دانشجویی خود را روی صفحهٔ اول بنویسید.
+  \item استفاده از هرگونه ابزار خارجی (از جمله ابزارهای هوش مصنوعی) مگر در صورت اعلام، مجاز نیست.
+  \item پاسخ‌ها را تا مهلت اعلام‌شده ارسال کنید.
+  \item تمام مراحل حل را به صورت شفاف و خوانا نشان دهید.
+\end{itemize}
+\end{tcolorbox}
+
+% -----------------------
+% مسائل
+% -----------------------
+\section*{مسائل}
+
+\begin{problem}
+\textbf{۱.} مختصات قطبی نقاط زیر را بیابید، به‌طوری‌که
+\[
+-\pi \le \theta < \pi \qquad \text{و} \qquad r \le 0.
+\]
+\begin{enumerate}
+  \item $(-2, 0)$
+  \item $(1, 0)$
+  \item $(0, -3)$
+  \item $\left(\tfrac{\sqrt{3}}{2}, \tfrac{1}{2}\right)$
+\end{enumerate}
+\end{problem}
+
+\begin{problem}
+\textbf{۲.} منحنی‌های دارای معادلهٔ قطبی زیر را رسم کنید.
+\begin{enumerate}
+\item $r = \theta,\ \theta \ge 0$
+\item $r = 1 - 2\cos \theta$
+\item $r = 2 + \cos \theta$
+\item $r = 2 \cos 4\theta$
+\item $r = \sin 5\theta$
+\end{enumerate}
+\end{problem}
+
+\begin{problem}
+\textbf{۳.} نقاط برخورد دو منحنی قطبی زیر را با محاسبه بیابید سپس منحنی‌ها را رسم کنید. بررسی کنید که محاسبات شما صحیح باشند.
+\[
+r = 1 + \cos\left(\frac{\theta}{2}\right), 
+\qquad
+r = 1 - \sin\left(\frac{\theta}{2}\right).
+\]
+\end{problem}
+
+\end{document}

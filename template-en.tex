@@ -1,0 +1,132 @@
+% Fancy Calculus I Problem Set Template for KNTU
+% Author: TA
+
+\documentclass[12pt]{article}
+
+% Packages
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{lipsum}
+\usepackage{datetime2}
+
+
+% Colors
+\definecolor{kntuBlue}{HTML}{004B8D}
+\definecolor{kntuGold}{HTML}{C5A900}
+\definecolor{lightgray}{gray}{0.9}
+
+% Header & Footer
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textbf{KNTU – Calculus I}}
+\chead{\textbf{Problem Set 1}}
+\rhead{\textbf{\thepage}}
+
+% Section formatting
+\titleformat{\section}{\Large\bfseries\color{kntuBlue}}{}{0em}{}
+\titleformat{\subsection}{\large\bfseries\color{kntuGold}}{}{0em}{}
+
+% Fancy title box
+\newtcolorbox{fancytitlebox}{
+  colback=kntuBlue!5!white,
+  colframe=kntuBlue,
+  coltitle=kntuBlue,
+  fonttitle=\bfseries\Large,
+  arc=4mm,
+  outer arc=4mm,
+  enhanced,
+  boxrule=0.8pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+% Problem environment
+\newtcolorbox{problem}{
+  colback=white,
+  colframe=kntuBlue,
+  arc=2mm,
+  outer arc=2mm,
+  boxed title style={colback=kntuBlue,colframe=kntuBlue},
+  title={\textbf{Problem}},
+  fonttitle=\bfseries,
+  breakable
+}
+
+% Solution environment (hidden by default)
+\newenvironment{solution}{
+  \begin{tcolorbox}[colback=lightgray, colframe=gray, title=Solution, breakable]
+}{
+  \end{tcolorbox}
+}
+
+\begin{document}
+
+% Title Box
+\begin{fancytitlebox}
+  \begin{center}
+    {\Huge\bfseries Calculus I – Problem Set 1 Polar Coordinates}\\[6pt]
+    {\large K.N. Toosi University of Technology}\\[4pt]
+    {\large Department of Mathematics}\\[6pt]
+    {\textbf{Teaching Assistants:} Seyed Amir Hosseini, Moslem Jamalpour}\\[4pt]
+    {\textbf{Date:} \DTMdisplaydate{2025}{11}{24}{-1}}
+  \end{center}
+\end{fancytitlebox}
+
+\vspace{1cm}
+
+% Instructions Box
+\begin{tcolorbox}[colback=kntuGold!10!white,colframe=kntuGold,title=Instructions]
+\begin{itemize}[leftmargin=1.2cm]
+  \item Write your full name and student ID on the first page.
+  \item The use of any external tools (including AI tools) is not allowed unless explicitly stated.
+  \item Submit your answers by the announced deadline.
+  \item Show all your work clearly.
+\end{itemize}
+\end{tcolorbox}
+
+\section*{Problems}
+
+\begin{problem}
+\textbf{1.} Find the polar coordinates, $-\pi \le \theta < \pi$ and $r \le 0$, of the following points given in Cartesian coordinates.
+\begin{enumerate}
+  \item $(-2, 0)$
+  \item $(1, 0)$
+  \item $(0, -3)$
+  \item $\left(\tfrac{\sqrt{3}}{2}, \tfrac{1}{2}\right)$
+\end{enumerate}
+\end{problem}
+
+\begin{problem}
+\textbf{2.} Sketch the curve with the given polar equation.
+
+\begin{enumerate}
+\item $r = \theta,\ heta \ge 0$
+\item $r = 1 - 2\cos \theta$
+\item $r = 2 + \cos \theta$
+\item $r = 2 \cos 4\theta$
+\item $r = \sin 5\theta$
+\end{enumerate}
+\end{problem}
+
+\begin{problem}
+\textbf{3.} Find the collision points of the two polar curves below, and sketch them. Determine whether your calculations are correct.
+
+
+\begin{align*}
+r &= 1 + \cos\left(\frac{\theta}{2}\right), \quad r = 1 - \sin\left(\frac{\theta}{2}\right).
+\end{align*}
+
+
+\end{problem}
+
+
+\end{document}
